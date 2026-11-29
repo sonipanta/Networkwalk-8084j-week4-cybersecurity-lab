@@ -69,6 +69,8 @@ The patient portal was examined to understand its behaviour and identify potenti
 ### Phase 3 – Document Security Analysis
 
 Retrieved PDF documents were examined to understand their encryption and investigate password recovery using the provided training tools.
+password.txt wordlist sourced from Google.
+Dictionary-based password recovery.
 
 ### Phase 4 – Exposed Resource Investigation
 
